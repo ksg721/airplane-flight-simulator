@@ -114,10 +114,6 @@ double Aircraft::getReserveFuelKg() const
  * AIRCRAFT : GET WEIGHT FORCE
  * Newton's equation: F = m * g
  *********************************************/
-/*********************************************
- * AIRCRAFT : GET WEIGHT FORCE
- * Newton's equation: F = m * g
- *********************************************/
 double Aircraft::getWeightForceN() const
 {
    return massKg * gravityMps2;
