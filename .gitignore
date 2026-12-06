@@ -17,6 +17,26 @@
 # Debugger Files
 *.pdb
 
+# Visual Studio cache and solution data
+.vs/
+*.suo
+*.user
+
+# Visual Studio and compiler output
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+**/*.obj
+**/*.ilk
+**/*.pdb
+**/*.lib
+**/*.exp
+**/*.recipe
+**/*.tlog/
+**/airplane.*/
+**/*.ipch
+
 # Compiled Dynamic libraries
 *.so
 *.dylib

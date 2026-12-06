@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="airplane-flight-simulator.vcxproj" Id="7eda7ede-2697-480a-ae45-06e337bd0dec" />
+</Solution>
