@@ -21,6 +21,11 @@ double prompt(string message)
    return response;
 }
 
+/***************************************************
+ * MAIN
+ * Prompt for aircraft and weather data, run the
+ * simulation, and display the flight report.
+ ***************************************************/
 int main()
 {
     double massKg;

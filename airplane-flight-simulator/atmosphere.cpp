@@ -17,11 +17,19 @@ namespace
     constexpr double gravityMps2 = 9.80665;
 }
 
+/*********************************************
+ * ATMOSPHERE : CONSTRUCTOR
+ * Initialize altitude and outside air temperature.
+ *********************************************/
 Atmosphere::Atmosphere(double altitudeMeters, double temperatureCelsius)
     : altitudeMeters(altitudeMeters), temperatureCelsius(temperatureCelsius)
 {
 }
 
+/*********************************************
+ * ATMOSPHERE : GET AIR DENSITY
+ * Use the standard atmosphere and ideal gas equations.
+ *********************************************/
 double Atmosphere::getAirDensityKgPerM3() const
 {
     // Pressure follows the standard atmosphere model. Density then follows:

@@ -14,6 +14,13 @@ private:
     double temperatureCelsius;
 
 public:
+    /*********************************************
+     * ATMOSPHERE : CONSTRUCTOR
+     *********************************************/
     Atmosphere(double altitudeMeters, double temperatureCelsius);
+
+    /*********************************************
+     * ATMOSPHERE : GET AIR DENSITY
+     *********************************************/
     double getAirDensityKgPerM3() const;
 };

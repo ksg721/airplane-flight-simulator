@@ -25,7 +25,9 @@ private:
     double reserveFuelKg;
 
 public:
-    // constructor
+    /*********************************************
+     * AIRCRAFT : CONSTRUCTOR
+     *********************************************/
     Aircraft(
         double massKg,
         double maximumMassKg,
@@ -39,7 +41,9 @@ public:
         double maximumThrustN,
         double reserveFuelKg);
 
-    // getters
+    /*********************************************
+     * AIRCRAFT : GETTERS
+     *********************************************/
     double getMassKg() const;
     double getFuelMassKg() const;
     double getFuelFlowKgPerHour() const;
@@ -49,11 +53,15 @@ public:
     double getDragCoefficient() const;
     double getMaximumThrustN() const;
     double getReserveFuelKg() const;
-    // physics calculations
+    /*********************************************
+     * AIRCRAFT : PHYSICS CALCULATIONS
+     *********************************************/
     double getWeightForceN() const;
     double calculateLiftN(double airDensityKgPerM3) const;
     double calculateDragN(double airDensityKgPerM3) const;
-    // validation
+    /*********************************************
+     * AIRCRAFT : VALIDATION
+     *********************************************/
     bool isWithinMassLimit() const;
     bool hasValidFuelAmount() const;
     bool hasEnoughFuel(double requiredFuelKg) const;

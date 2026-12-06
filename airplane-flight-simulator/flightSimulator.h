@@ -34,6 +34,9 @@ struct FlightReport
    double dragN;
    vector<string> events;
 
+   /*********************************************
+    * FLIGHT REPORT : CONSTRUCTOR
+    *********************************************/
    FlightReport();
 };
 
@@ -44,9 +47,15 @@ struct FlightReport
 class FlightSimulator
 {
 public:
+   /*********************************************
+    * FLIGHT SIMULATOR : SIMULATE FLIGHT
+    *********************************************/
    FlightReport simulateFlight(const Aircraft& aircraft,
       const Weather& weather, double distanceKm) const;
 
+   /*********************************************
+    * FLIGHT SIMULATOR : PRINT REPORT
+    *********************************************/
    void printReport(const FlightReport& report,
       const Weather& weather) const;
 };

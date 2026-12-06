@@ -19,7 +19,9 @@ private:
     double windAngleDegrees;
 
 public:
-    // constructor
+    /*********************************************
+     * WEATHER : CONSTRUCTOR
+     *********************************************/
     Weather(
         string condition,
         double temperatureCelsius,
@@ -27,12 +29,16 @@ public:
         double windSpeedKmh,
         double windAngleDegrees);
 
-    // getters
+    /*********************************************
+     * WEATHER : GETTERS
+     *********************************************/
     double getTemperatureCelsius() const;
     double getAltitudeMeters() const;
     double getWindSpeedMps() const;
     string getCondition() const;
-    // wind calculations
+    /*********************************************
+     * WEATHER : WIND CALCULATIONS
+     *********************************************/
     double getHeadwindComponentMps() const;
     double getCrosswindComponentMps() const;
     double getGroundSpeedMps(double trueAirspeedMps) const;

@@ -13,6 +13,10 @@ namespace
     constexpr double kmhToMps = 1000.0 / 3600.0;
 }
 
+/*********************************************
+ * AIRCRAFT : CONSTRUCTOR
+ * Initialize the aircraft's physical and fuel data.
+ *********************************************/
 Aircraft::Aircraft(
     double massKg,
     double maximumMassKg,
@@ -66,26 +70,41 @@ double Aircraft::getCruiseAirspeedMps() const
    return cruiseAirspeedKmh * kmhToMps;
 }
 
+/*********************************************
+ * AIRCRAFT : GET WING AREA
+ *********************************************/
 double Aircraft::getWingAreaM2() const
 {
    return wingAreaM2;
 }
 
+/*********************************************
+ * AIRCRAFT : GET LIFT COEFFICIENT
+ *********************************************/
 double Aircraft::getLiftCoefficient() const
 {
    return liftCoefficient;
 }
 
+/*********************************************
+ * AIRCRAFT : GET DRAG COEFFICIENT
+ *********************************************/
 double Aircraft::getDragCoefficient() const
 {
    return dragCoefficient;
 }
 
+/*********************************************
+ * AIRCRAFT : GET MAXIMUM THRUST
+ *********************************************/
 double Aircraft::getMaximumThrustN() const
 {
    return maximumThrustN;
 }
 
+/*********************************************
+ * AIRCRAFT : GET RESERVE FUEL
+ *********************************************/
 double Aircraft::getReserveFuelKg() const
 {
    return reserveFuelKg;
@@ -95,7 +114,14 @@ double Aircraft::getReserveFuelKg() const
  * AIRCRAFT : GET WEIGHT FORCE
  * Newton's equation: F = m * g
  *********************************************/
-double Aircraft::getWeightForceN() const { return massKg * gravityMps2; }
+/*********************************************
+ * AIRCRAFT : GET WEIGHT FORCE
+ * Newton's equation: F = m * g
+ *********************************************/
+double Aircraft::getWeightForceN() const
+{
+   return massKg * gravityMps2;
+}
 
 /*********************************************
  * AIRCRAFT : CALCULATE LIFT
@@ -127,16 +153,29 @@ double Aircraft::calculateDragN(double density) const
     return 0.5 * density * speed * speed * wingAreaM2 * dragCoefficient;
 }
 
+/*********************************************
+ * AIRCRAFT : CHECK MASS LIMIT
+ * Verify that the aircraft mass is positive
+ * and does not exceed the maximum mass.
+ *********************************************/
 bool Aircraft::isWithinMassLimit() const
 {
     return massKg > 0 && massKg <= maximumMassKg;
 }
 
+/*********************************************
+ * AIRCRAFT : CHECK FUEL AMOUNT
+ * Verify that fuel is within tank capacity.
+ *********************************************/
 bool Aircraft::hasValidFuelAmount() const
 {
     return fuelCapacityKg > 0 && fuelMassKg >= 0 && fuelMassKg <= fuelCapacityKg;
 }
 
+/*********************************************
+ * AIRCRAFT : CHECK REQUIRED FUEL
+ * Verify that the flight can keep its reserve.
+ *********************************************/
 bool Aircraft::hasEnoughFuel(double requiredFuelKg) const
 {
     return fuelMassKg >= requiredFuelKg + reserveFuelKg;
